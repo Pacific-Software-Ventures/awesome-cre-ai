@@ -117,6 +117,7 @@ Compared in full, with sources: [Best AI Tools for CRE Brokers (2026)](https://p
 - [Smart Capital Center](https://smartcapitalcenter.com/): An AI platform for CRE investment and lending, with agents for screening and underwriting.
 - [Prophia](https://www.prophia.com/): AI for CRE documents that turns leases and loan documents into structured data, with experts in the loop.
 - [V7 Go](https://www.v7labs.com/go): AI workflows for document-heavy work across private markets, insurance and real estate.
+- [DeedArc](https://deedarc.com/for-lenders/): A UK property bridging case workspace with an assistant that searches attached documents and shows quoted passages for review.
 
 Compared in full, with sources: [Best AI Tools for CRE Lenders (2026)](https://pacificsoftwareventures.com/best-ai-tools-for-commercial-real-estate-lenders).
 
